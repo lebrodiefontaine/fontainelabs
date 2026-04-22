@@ -2,7 +2,7 @@ import Image from "next/image"
 import { cn } from "@/lib/utils"
 
 interface AppIconProps {
-  app: "aura-pro" | "uni-chance" | "link"
+  app: "aura-pro" | "uni-chance" | "link" | "delta"
   size?: "sm" | "md" | "lg" | "xl"
   className?: string
 }
@@ -26,6 +26,8 @@ export function AppIcon({ app, size = "md", className }: AppIconProps) {
         return "/app-icons/uni-chance-icon.png"
       case "link":
         return "/app-icons/link-icon.png"
+      case "delta":
+        return "/app-icons/delta-icon.png"
       default:
         return "/placeholder.svg"
     }

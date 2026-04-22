@@ -20,7 +20,7 @@ export default function Home() {
   }
 
   const deltaApp = {
-    appStore: "#", // Placeholder - replace with actual App Store URL when available
+    appStore: "https://apps.apple.com/us/app/delta-habit-pivot-table/id6757167919",
   }
 
   const apps = [
@@ -66,7 +66,7 @@ export default function Home() {
     {
       name: "delta",
       href: "/delta",
-      icon: "aura-pro" as const,
+      icon: "delta" as const,
       tagline: "habit tracking",
       description:
         "track your habits and build better routines with our intuitive habit tracking app. visualize your progress and stay motivated.",
