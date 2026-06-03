@@ -2,38 +2,67 @@ import Link from "next/link"
 
 export function SiteFooter() {
   return (
-    <footer className="w-full border-t border-black">
-      <div className="mx-auto max-w-4xl px-4 py-8 space-y-6">
+    <footer className="mt-16 w-full border-t border-slate-200 bg-white/80">
+      <div className="mx-auto max-w-6xl space-y-10 px-4 py-10 md:px-6">
         <div>
-          <div className="text-base">fontaine labs llc</div>
-          <p className="text-sm">creating innovative mobile experiences for a connected world.</p>
+          <div className="text-base font-semibold text-slate-900">Fontaine Labs LLC</div>
+          <p className="mt-2 max-w-xl text-sm text-slate-600">
+            Creating thoughtful mobile products that help people build stronger habits, better relationships, and
+            smarter decisions.
+          </p>
         </div>
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 text-sm">
+        <div className="grid grid-cols-1 gap-8 text-sm sm:grid-cols-3">
           <div className="space-y-2">
-            <div>apps</div>
-            <Link href="/aura-pro">aura pro</Link>
-            <Link href="/uni-chance">unichance</Link>
-            <Link href="/link">likeback</Link>
-            <Link href="/delta">delta</Link>
+            <div className="font-medium text-slate-900">Apps</div>
+            <Link href="/aura-pro" className="block text-slate-600">
+              Aura Pro
+            </Link>
+            <Link href="/uni-chance" className="block text-slate-600">
+              UniChance
+            </Link>
+            <Link href="/link" className="block text-slate-600">
+              Link
+            </Link>
+            <Link href="/delta" className="block text-slate-600">
+              Delta
+            </Link>
           </div>
           <div className="space-y-2">
-            <div>support</div>
-            <Link href="/support-aura-pro">aura pro support</Link>
-            <Link href="/support-uni-chance">unichance support</Link>
-            <Link href="/link/support">likeback support</Link>
-            <Link href="/delta/support">delta support</Link>
+            <div className="font-medium text-slate-900">Support</div>
+            <Link href="/support-aura-pro" className="block text-slate-600">
+              Aura Pro Support
+            </Link>
+            <Link href="/support-uni-chance" className="block text-slate-600">
+              UniChance Support
+            </Link>
+            <Link href="/link/support" className="block text-slate-600">
+              Link Support
+            </Link>
+            <Link href="/delta/support" className="block text-slate-600">
+              Delta Support
+            </Link>
           </div>
           <div className="space-y-2">
-            <div>legal</div>
-            <Link href="/link/terms">terms of service</Link>
-            <Link href="/link/privacy">privacy policy</Link>
-            <Link href="/link/child-safety">child safety standards</Link>
-            <Link href="/delta/terms">delta terms</Link>
-            <Link href="/delta/privacy">delta privacy</Link>
+            <div className="font-medium text-slate-900">Legal</div>
+            <Link href="/link/terms" className="block text-slate-600">
+              Terms of Service
+            </Link>
+            <Link href="/link/privacy" className="block text-slate-600">
+              Privacy Policy
+            </Link>
+            <Link href="/link/child-safety" className="block text-slate-600">
+              Child Safety Standards
+            </Link>
+            <Link href="/delta/terms" className="block text-slate-600">
+              Delta Terms
+            </Link>
+            <Link href="/delta/privacy" className="block text-slate-600">
+              Delta Privacy
+            </Link>
           </div>
         </div>
-        <div className="pt-4 border-t border-black text-xs">
-          © 2024 fontaine labs llc. all rights reserved.
+        <div className="border-t border-slate-200 pt-4 text-xs text-slate-500">
+          © 2026 Fontaine Labs LLC. All rights reserved.
         </div>
       </div>
     </footer>

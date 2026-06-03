@@ -25,23 +25,23 @@ export default function Home() {
 
   const apps = [
     {
-      name: "aura pro",
+      name: "Aura Pro",
       href: "/aura-pro",
       icon: "aura-pro" as const,
-      tagline: "elite aura analysis",
+      tagline: "Elite Aura Analysis",
       description:
-        "discover your unique aura signature with our advanced facial analysis technology. reveal insights about your energy and spiritual alignment.",
+        "Discover your unique aura signature with advanced facial analysis and reveal meaningful insights about your energy and spiritual alignment.",
       supportHref: "/support-aura-pro",
       privacyHref: "/privacy-policy-aura-pro",
       badges: [{ store: "app-store" as const, href: auraPro.appStore }],
     },
     {
-      name: "unichance",
+      name: "UniChance",
       href: "/uni-chance",
       icon: "uni-chance" as const,
-      tagline: "admissions analysis",
+      tagline: "Admissions Analysis",
       description:
-        "navigate the college admissions process with confidence using our ai-powered platform. calculate your chances of getting into top universities.",
+        "Navigate college admissions with confidence using AI-powered insights that estimate your chances across top universities.",
       supportHref: "/support-uni-chance",
       privacyHref: "/privacy-policy-uni-chance",
       badges: [
@@ -50,12 +50,12 @@ export default function Home() {
       ],
     },
     {
-      name: "link",
+      name: "Link",
       href: "/link",
       icon: "link" as const,
-      tagline: "match with anyone",
+      tagline: "Match Through Trusted Connections",
       description:
-        "a dating app that leverages your mutual friends to create meaningful connections. find potential partners through trusted social networks.",
+        "A dating app that uses mutual friends to help you create meaningful relationships through trusted social circles.",
       supportHref: "/support-link",
       privacyHref: "/link/privacy",
       badges: [
@@ -64,12 +64,12 @@ export default function Home() {
       ],
     },
     {
-      name: "delta",
+      name: "Delta",
       href: "/delta",
       icon: "delta" as const,
-      tagline: "habit tracking",
+      tagline: "Habit Tracking",
       description:
-        "track your habits and build better routines with our intuitive habit tracking app. visualize your progress and stay motivated.",
+        "Track habits, build stronger routines, and stay motivated with clear progress insights designed for consistency.",
       supportHref: "/delta/support",
       privacyHref: "/delta/privacy",
       badges: [{ store: "app-store" as const, href: deltaApp.appStore }],
@@ -77,63 +77,99 @@ export default function Home() {
   ]
 
   return (
-    <div className="min-h-screen">
+    <div className="min-h-screen text-slate-900">
       <SiteHeader />
-      <main className="mx-auto max-w-4xl px-4 py-10 space-y-12">
-        <section className="space-y-2">
-          <h1 className="text-xl">innovative mobile apps for modern life</h1>
-          <p>at fontaine labs, we create beautiful, intuitive mobile applications that enhance your daily experience.</p>
+      <main className="mx-auto flex w-full max-w-6xl flex-col gap-16 px-4 py-10 md:px-6 md:py-14">
+        <section className="glass-card overflow-hidden rounded-3xl">
+          <div className="bg-gradient-to-br from-slate-900 via-blue-900 to-indigo-700 px-6 py-14 text-white md:px-10">
+            <p className="text-sm font-semibold uppercase tracking-[0.22em] text-blue-200">Fontaine Labs</p>
+            <h1 className="mt-4 max-w-2xl text-4xl font-semibold tracking-tight md:text-5xl">
+              Mobile products crafted with clarity, precision, and taste.
+            </h1>
+            <p className="mt-6 max-w-2xl text-base text-blue-100 md:text-lg">
+              We design and build consumer apps that help people improve everyday decisions, routines, and
+              relationships through intuitive product experiences.
+            </p>
+            <div className="mt-8 flex flex-wrap gap-4">
+              <Link
+                href="/#apps"
+                className="inline-flex items-center rounded-xl bg-white px-5 py-2.5 text-sm font-semibold text-slate-900 transition-transform hover:-translate-y-0.5"
+              >
+                Explore Apps
+              </Link>
+              <Link
+                href="/#contact"
+                className="inline-flex items-center rounded-xl border border-white/40 px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:border-white/70"
+              >
+                Contact Us
+              </Link>
+            </div>
+          </div>
         </section>
 
         <section id="apps" className="space-y-6">
           <div className="space-y-2">
-            <h2 className="text-lg">apps</h2>
-            <p>download our apps</p>
+            <h2 className="text-2xl font-semibold tracking-tight">Our Apps</h2>
+            <p className="text-slate-600">Products built to be simple, useful, and beautifully executed.</p>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
             {apps.map((app) => (
-              <div key={app.name} className="space-y-3">
-                <AppIcon app={app.icon} size="lg" />
-                <div className="space-y-1">
-                  <Link href={app.href} className="text-base">
-                    {app.name}
+              <article
+                key={app.name}
+                className="glass-card rounded-2xl p-6 transition-all hover:-translate-y-1 hover:shadow-2xl hover:shadow-blue-950/10"
+              >
+                <div className="flex items-start gap-4">
+                  <AppIcon app={app.icon} size="lg" className="shrink-0" />
+                  <div className="space-y-1">
+                    <Link href={app.href} className="text-xl font-semibold tracking-tight text-slate-900">
+                      {app.name}
+                    </Link>
+                    <div className="text-sm font-medium text-blue-700">{app.tagline}</div>
+                  </div>
+                </div>
+                <p className="mt-4 text-sm leading-6 text-slate-600">{app.description}</p>
+                <div className="mt-4 flex flex-wrap gap-4 text-sm font-medium">
+                  <Link href={app.supportHref} className="text-slate-700">
+                    Support
                   </Link>
-                  <div className="text-sm">{app.tagline}</div>
-                  <p className="text-sm">{app.description}</p>
+                  <Link href={app.privacyHref} className="text-slate-700">
+                    Privacy Policy
+                  </Link>
                 </div>
-                <div className="flex flex-wrap gap-4 text-sm">
-                  <Link href={app.supportHref}>support</Link>
-                  <Link href={app.privacyHref}>privacy policy</Link>
-                </div>
-                <div className="flex flex-wrap gap-4 text-sm">
-                  {app.badges.map((badge) => (
+                <div className="mt-4 flex flex-wrap gap-3">
+                  {app.badges
+                    .filter((badge) => badge.href !== "#")
+                    .map((badge) => (
                     <StoreBadge key={`${app.name}-${badge.store}`} store={badge.store} href={badge.href} />
-                  ))}
+                    ))}
                 </div>
-              </div>
+              </article>
             ))}
           </div>
         </section>
 
-        <section id="info" className="space-y-2">
-          <h2 className="text-lg">info</h2>
-          <p>fontaine labs is an app studio helping users improve their lives with consumer mobile apps</p>
-        </section>
-
-        <section id="about" className="space-y-2">
-          <h2 className="text-lg">about</h2>
+        <section id="about" className="glass-card rounded-2xl p-6 md:p-8">
+          <h2 className="text-2xl font-semibold tracking-tight">About Fontaine Labs</h2>
           <p>
-            founded with a passion for creating exceptional mobile experiences, fontaine labs llc is dedicated to
-            developing innovative applications that solve real problems. our team of talented developers, designers,
-            and product specialists work together to craft apps that are both beautiful and functional.
+            Founded with a passion for exceptional mobile experiences, Fontaine Labs LLC creates products that solve
+            real user problems while maintaining a high bar for quality and usability. Our team of developers, product
+            thinkers, and designers works together to ship apps that feel both elegant and practical.
           </p>
         </section>
 
-        <section id="contact" className="space-y-2">
-          <h2 className="text-lg">contact</h2>
-          <p>have questions about our apps? we'd love to hear from you!</p>
-          <p>email: founder@fontainelabs.com</p>
-          <p>business hours: monday-friday, 9am-5pm est</p>
+        <section id="contact" className="grid grid-cols-1 gap-4 md:grid-cols-3">
+          <div className="glass-card rounded-2xl p-6">
+            <div className="text-sm font-medium text-slate-500">Email</div>
+            <p className="mt-2 text-base font-semibold">founder@fontainelabs.com</p>
+          </div>
+          <div className="glass-card rounded-2xl p-6">
+            <div className="text-sm font-medium text-slate-500">Business Hours</div>
+            <p className="mt-2 text-base font-semibold">Monday - Friday, 9AM - 5PM EST</p>
+          </div>
+          <div className="glass-card rounded-2xl p-6">
+            <div className="text-sm font-medium text-slate-500">Location</div>
+            <p className="mt-2 text-base font-semibold">United States</p>
+          </div>
         </section>
       </main>
       <SiteFooter />

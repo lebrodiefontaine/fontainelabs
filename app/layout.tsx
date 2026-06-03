@@ -3,9 +3,10 @@ import "./globals.css"
 import type { Metadata } from "next"
 
 export const metadata: Metadata = {
-  title: "Fontaine Labs LLC",
-  description: "Innovating for a better tomorrow. We specialize in cutting-edge research and development.",
-    generator: 'v0.dev'
+  title: "Fontaine Labs | Consumer Mobile Apps",
+  description:
+    "Fontaine Labs builds polished consumer mobile applications for habits, relationships, and better everyday decisions.",
+  generator: "v0.dev",
 }
 
 export default function RootLayout({
@@ -15,7 +16,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className="scroll-smooth">
-      <body className="antialiased">{children}</body>
+      <body className="antialiased text-slate-900">{children}</body>
     </html>
   )
 }
