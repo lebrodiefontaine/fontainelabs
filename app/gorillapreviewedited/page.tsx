@@ -34,8 +34,8 @@ export const metadata: Metadata = {
 }
 
 const LIVE = "https://www.gorillalawfirm.com"
-const PHONE = "(806) 375-3855"
-const TEL = "tel:8063753855"
+const PHONE = "(806) 744-4477"
+const TEL = "tel:+18067444477"
 
 const nav = [
   { label: "Our Attorney", href: "#attorney" },

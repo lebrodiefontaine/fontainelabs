@@ -20,8 +20,8 @@ export function ContactForm() {
         <p className="font-display text-3xl uppercase text-white">Message received (preview)</p>
         <p className="mt-3 text-sm text-white/70">
           This is a design preview, so the form isn&apos;t connected yet. Call{" "}
-          <a href="tel:8063753855" className="font-semibold text-white underline">
-            (806) 375-3855
+          <a href="tel:+18067444477" className="font-semibold text-white underline">
+            (806) 744-4477
           </a>{" "}
           to talk to the Gorilla now.
         </p>
